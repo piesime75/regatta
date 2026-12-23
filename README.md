@@ -1,2 +1,2 @@
-# regatta
-applicazione gps per regate veliche
+# Regatta
+Applicazione GPS per regate veliche
